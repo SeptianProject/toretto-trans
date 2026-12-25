@@ -220,11 +220,11 @@ export default async function TourDetailPage({ params }: Props) {
       <div className="mt-6 grid gap-10 lg:grid-cols-3">
         <div className="lg:col-span-2">
           <div className="flex flex-wrap items-center gap-3 text-sm">
-            <span className="rounded-full bg-amber-400/15 px-3 py-1 font-medium text-amber-300">
+            <span className="rounded-full bg-amber-400/15 px-3 py-1 font-medium text-amber-600">
               {tour.category}
             </span>
             {tour.isPopular && (
-              <span className="rounded-full bg-emerald-400/15 px-3 py-1 font-medium text-emerald-300">
+              <span className="rounded-full bg-emerald-400/15 px-3 py-1 font-medium text-emerald-600">
                 Populer
               </span>
             )}
@@ -238,7 +238,7 @@ export default async function TourDetailPage({ params }: Props) {
               ) : null}
             </span>
             <span className="inline-flex items-center gap-1 text-slate-300">
-              <Clock className="h-4 w-4 text-amber-300" />
+              <Clock className="h-4 w-4 text-amber-600" />
               {tour.duration}
             </span>
           </div>

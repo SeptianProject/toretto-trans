@@ -5,7 +5,7 @@ const FOOTER_LINKS = [
   { href: "/tour", label: "Paket Tour" },
   { href: "/destinasi", label: "Destinasi" },
   { href: "/sewa-mobil", label: "Sewa Mobil" },
-  { href: "/sewa-bus", label: "Sewa Bis" },
+  { href: "/sewa-bus", label: "Sewa Bus" },
   { href: "/tentang", label: "Tentang" },
 ];
 
@@ -16,7 +16,7 @@ export function Footer() {
         <div>
           <BrandLogo size="sm" />
           <p className="mt-3 max-w-xl text-sm leading-6 text-muted">
-            Partner perjalanan untuk Tour Travel Surabaya, Sewa Bis Surabaya,
+            Partner perjalanan untuk Tour Travel Surabaya, Sewa Bus Surabaya,
             paket wisata keluarga, dan perjalanan korporat yang nyaman.
           </p>
           <p className="mt-4 text-sm text-muted">Surabaya, Jawa Timur</p>

@@ -92,7 +92,7 @@ export interface BookingState {
 export interface Vehicle {
   id: string;
   slug: string;
-  type: "mobil" | "bis";
+  type: "mobil" | "bus";
   name: string;
   capacity: number;
   pricePerDay: number;

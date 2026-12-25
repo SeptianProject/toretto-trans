@@ -31,7 +31,7 @@ This repository rebuilds the PT New Toretto Trans frontend with the Next.js App 
 - Every page should define `metadata` with title, description, and openGraph data.
 - Use semantic HTML landmarks such as `header`, `nav`, `main`, `section`, `article`, and `footer`.
 - Provide descriptive alt text for every image.
-- Target the business keywords: Tour Travel Surabaya, Sewa Bis Surabaya, and Paket Tour Pantai.
+- Target the business keywords: Tour Travel Surabaya, Sewa Bus Surabaya, and Paket Tour Pantai.
 
 ## UI and UX
 

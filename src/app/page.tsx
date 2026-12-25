@@ -13,9 +13,9 @@ import {
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = buildMetadata({
-  title: "PT New Toretto Trans | Tour Travel Surabaya & Sewa Bis Terpercaya",
+  title: "PT New Toretto Trans | Tour Travel Surabaya & Sewa Bus Terpercaya",
   description:
-    "Jelajahi destinasi impian Anda bersama PT New Toretto Trans, penyedia jasa Tour Travel Surabaya dan Sewa Bis Surabaya terbaik. Berpengalaman 5+ tahun melayani Paket Tour Pantai, Alam, hingga Corporate Gathering dengan layanan pemesanan mudah (Easy Bookings).",
+    "Jelajahi destinasi impian Anda bersama PT New Toretto Trans, penyedia jasa Tour Travel Surabaya dan Sewa Bus Surabaya terbaik. Berpengalaman 5+ tahun melayani Paket Tour Pantai, Alam, hingga Corporate Gathering dengan layanan pemesanan mudah (Easy Bookings).",
   url: "/",
   image: "/logo.webp",
 });
@@ -179,7 +179,7 @@ export default function HomePage() {
           <section className="max-w-2xl">
             <span className="inline-flex items-center gap-2 rounded-full border border-amber-300/25 bg-amber-400/10 px-4 py-2 text-sm font-medium text-amber-500">
               <Star className="h-4 w-4 fill-current" />
-              Tour Travel Surabaya & Sewa Bis Terpercaya
+              Tour Travel Surabaya & Sewa Bus Terpercaya
             </span>
             <h1 className="mt-6 text-4xl font-semibold tracking-tight text-heading sm:text-5xl lg:text-6xl">
               Jelajahi Destinasi Populer Bersama PT New Toretto Trans

@@ -21,7 +21,7 @@ export function BrandLogo({
     <>
       <span className="flex shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-white p-1 ring-1 ring-white/10">
         <Image
-          src="/PT_New_Toretto_Trans_Logo.jpeg"
+          src="/PT_New_Toretto_Trans_Logo.webp"
           alt="Toretto Trans"
           width={sizeClasses[size].image}
           height={sizeClasses[size].image}

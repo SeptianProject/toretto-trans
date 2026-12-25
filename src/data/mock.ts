@@ -421,6 +421,7 @@ export const mockTestimonials: Testimonial[] = [
 export const mockVehicles: Vehicle[] = [
   {
     id: "1",
+    slug: "toyota-alphard",
     type: "mobil",
     name: "Toyota Alphard",
     capacity: 7,
@@ -431,6 +432,7 @@ export const mockVehicles: Vehicle[] = [
   },
   {
     id: "2",
+    slug: "toyota-avanza",
     type: "mobil",
     name: "Toyota Avanza",
     capacity: 7,
@@ -441,6 +443,7 @@ export const mockVehicles: Vehicle[] = [
   },
   {
     id: "3",
+    slug: "toyota-innova-reborn",
     type: "mobil",
     name: "Toyota Innova Reborn",
     capacity: 8,
@@ -451,6 +454,7 @@ export const mockVehicles: Vehicle[] = [
   },
   {
     id: "4",
+    slug: "toyota-innova-zenix-q",
     type: "mobil",
     name: "Zenix Q",
     capacity: 7,
@@ -461,6 +465,7 @@ export const mockVehicles: Vehicle[] = [
   },
   {
     id: "5",
+    slug: "toyota-hiace-premio",
     type: "mobil",
     name: "Premio",
     capacity: 14,
@@ -471,6 +476,7 @@ export const mockVehicles: Vehicle[] = [
   },
   {
     id: "6",
+    slug: "toyota-innova-zenix-g",
     type: "mobil",
     name: "Zenix G",
     capacity: 7,
@@ -481,6 +487,7 @@ export const mockVehicles: Vehicle[] = [
   },
   {
     id: "7",
+    slug: "toyota-hiace-commuter",
     type: "mobil",
     name: "Commuter",
     capacity: 16,
@@ -491,7 +498,8 @@ export const mockVehicles: Vehicle[] = [
   },
   {
     id: "8",
-    type: "bis",
+    slug: "medium-bus-pariwisata",
+    type: "bus",
     name: "Bus Medium (35 seat)",
     capacity: 35,
     pricePerDay: 1700000,
@@ -508,7 +516,8 @@ export const mockVehicles: Vehicle[] = [
   },
   {
     id: "9",
-    type: "bis",
+    slug: "big-bus-pariwisata",
+    type: "bus",
     name: "Bus Besar (50 seat)",
     capacity: 50,
     pricePerDay: 2000000,

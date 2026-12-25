@@ -6,7 +6,7 @@ import { buildMetadata } from "@/components/Seo";
 export const metadata: Metadata = buildMetadata({
   title: "Tentang PT New Toretto Trans",
   description:
-    "Profil PT New Toretto Trans sebagai penyedia Tour Travel Surabaya dan Sewa Bis Surabaya dengan fokus premium dan scalable.",
+    "Profil PT New Toretto Trans sebagai penyedia Tour Travel Surabaya dan Sewa Bs Surabaya dengan fokus premium dan scalable.",
   url: "/tentang",
   image: "/logo.webp",
 });

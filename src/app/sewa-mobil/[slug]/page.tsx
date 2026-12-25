@@ -389,7 +389,7 @@ export default async function VehicleDetailPage({ params }: Props) {
             {relatedVehicles.map((item) => (
               <Link
                 key={item.id}
-                href={`/sewa-mobil/${item.id}`}
+                href={`/sewa-mobil/${item.slug}`}
                 className="group flex flex-col rounded-3xl border border-white/10 bg-white/5 p-5 transition hover:border-amber-300/40">
                 <div className="relative mb-4 h-40 w-full overflow-hidden rounded-2xl bg-white/5">
                   <Image

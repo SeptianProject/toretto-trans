@@ -6,7 +6,7 @@ export const NAV_LINKS = [
   { href: "/tour", label: "Tour" },
   { href: "/destinasi", label: "Destinasi" },
   { href: "/sewa-mobil", label: "Sewa Mobil" },
-  { href: "/sewa-bus", label: "Sewa Bis" },
+  { href: "/sewa-bus", label: "Sewa Bus" },
   { href: "/tentang", label: "Tentang" },
 ];
 
