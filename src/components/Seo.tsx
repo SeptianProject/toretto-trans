@@ -12,7 +12,7 @@ export function buildMetadata({
   title,
   description,
   url,
-  image = "/logo.png",
+  image = "/logo.webp",
 }: SEOProps): Metadata {
   return {
     title,
@@ -39,7 +39,7 @@ export default function Seo({
   title,
   description,
   url,
-  image = "/logo.png",
+  image = "/logo.webp",
 }: SEOProps) {
   const organization = {
     "@context": "https://schema.org",

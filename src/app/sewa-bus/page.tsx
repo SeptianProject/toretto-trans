@@ -12,7 +12,7 @@ export const metadata: Metadata = buildMetadata({
   description:
     "Sewa Bis Surabaya dari PT New Toretto Trans untuk rombongan wisata, sekolah, dan perjalanan perusahaan.",
   url: "/sewa-bus",
-  image: "/logo.png",
+  image: "/logo.webp",
 });
 
 export default function SewaBusPage() {

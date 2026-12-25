@@ -17,7 +17,7 @@ export const metadata: Metadata = buildMetadata({
   description:
     "Jelajahi destinasi impian Anda bersama PT New Toretto Trans, penyedia jasa Tour Travel Surabaya dan Sewa Bis Surabaya terbaik. Berpengalaman 5+ tahun melayani Paket Tour Pantai, Alam, hingga Corporate Gathering dengan layanan pemesanan mudah (Easy Bookings).",
   url: "/",
-  image: "/logo.png",
+  image: "/logo.webp",
 });
 
 interface TourCard {

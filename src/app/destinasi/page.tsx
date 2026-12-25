@@ -9,7 +9,7 @@ export const metadata: Metadata = buildMetadata({
   description:
     "Daftar destinasi wisata unggulan PT New Toretto Trans untuk perjalanan pantai, pulau, dan alam dari Surabaya.",
   url: "/destinasi",
-  image: "/logo.png",
+  image: "/logo.webp",
 });
 
 export default function DestinasiPage() {
@@ -27,20 +27,18 @@ export default function DestinasiPage() {
             <article
               key={destination.id}
               className="rounded-3xl border border-white/10 bg-white/5 p-6">
-                <div className="relative w-full h-[200px] overflow-hidden rounded-2xl mb-5">
-                  <Image
-                    src={destination.image}
-                    alt={destination.name}
-                    fill
-                    className="object-cover"
-                    sizes="(max-width: 768px) 100vw, 500px"
-                  />
-                </div>
+              <div className="relative w-full h-50 overflow-hidden rounded-2xl mb-5">
+                <Image
+                  src={destination.image}
+                  alt={destination.name}
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 768px) 100vw, 500px"
+                />
+              </div>
               <div className="flex items-end w-full gap-2">
                 <MapPin className="h-5 w-5 text-amber-300" />
-                <p className="text-sm text-slate-400">
-                  {destination.province}
-                </p>
+                <p className="text-sm text-slate-400">{destination.province}</p>
               </div>
               <h2 className="mt-2 text-xl font-semibold text-white">
                 {destination.name}

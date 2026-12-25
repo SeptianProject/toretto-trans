@@ -8,7 +8,7 @@ export const metadata: Metadata = buildMetadata({
   description:
     "Profil PT New Toretto Trans sebagai penyedia Tour Travel Surabaya dan Sewa Bis Surabaya dengan fokus premium dan scalable.",
   url: "/tentang",
-  image: "/logo.png",
+  image: "/logo.webp",
 });
 
 export default function AboutPage() {

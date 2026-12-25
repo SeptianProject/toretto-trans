@@ -2,6 +2,12 @@
 
 export type TourCategory = "Semua" | "Pulau" | "Pantai" | "Alam" | "Gathering";
 
+export interface TourItineraryItem {
+  day: string;
+  title: string;
+  activities: string[];
+}
+
 export interface Tour {
   id: string;
   slug: string;
@@ -17,6 +23,10 @@ export interface Tour {
   reviewCount: number;
   highlights: string[];
   isPopular: boolean;
+  meetingPoint?: string;
+  includes?: string[];
+  excludes?: string[];
+  itinerary?: TourItineraryItem[];
 }
 
 export interface Destination {
@@ -81,6 +91,7 @@ export interface BookingState {
 
 export interface Vehicle {
   id: string;
+  slug: string;
   type: "mobil" | "bis";
   name: string;
   capacity: number;

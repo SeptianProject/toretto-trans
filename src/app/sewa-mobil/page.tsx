@@ -12,7 +12,7 @@ export const metadata: Metadata = buildMetadata({
   description:
     "Layanan sewa mobil Surabaya dari PT New Toretto Trans untuk perjalanan keluarga, bisnis, dan wisata.",
   url: "/sewa-mobil",
-  image: "/logo.png",
+  image: "/logo.webp",
 });
 
 export default function SewaMobilPage() {

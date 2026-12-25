@@ -11,7 +11,7 @@ export const metadata: Metadata = buildMetadata({
   description:
     "Daftar paket tour PT New Toretto Trans dengan kategori Pulau, Pantai, Alam, dan Gathering.",
   url: "/tour",
-  image: "/logo.png",
+  image: "/logo.webp",
 });
 
 export default function TourPage() {
@@ -28,7 +28,7 @@ export default function TourPage() {
           {mockTours.map((tour) => (
             <Link key={tour.id} href={`/tour/${tour.slug}`} className="block">
               <article className="h-full flex flex-col rounded-3xl border border-white/10 bg-white/5 p-6 hover:shadow-lg transition">
-                <div className="relative w-full h-[200px] overflow-hidden rounded-2xl mb-6">
+                <div className="relative w-full h-50 overflow-hidden rounded-2xl mb-6">
                   <Image
                     src={tour.image}
                     alt={tour.title}

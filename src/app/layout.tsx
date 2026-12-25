@@ -42,8 +42,8 @@ export const metadata: Metadata = {
     type: "website",
   },
   icons: {
-    icon: [{ url: "/favicon.ico" }, { url: "/logo.png", type: "image/png" }],
-    apple: "/logo.png",
+    icon: [{ url: "/favicon.ico" }, { url: "/logo.webp", type: "image/png" }],
+    apple: "/logo.webp",
     shortcut: "/favicon.ico",
   },
   verification: {
@@ -62,8 +62,8 @@ export default async function RootLayout({
     "@type": "AutoRental",
     name: "PT New Toretto Trans Tour & Travel",
     url: "https://toretto.biz.id",
-    logo: "https://toretto.biz.id/logo.png",
-    image: "https://toretto.biz.id/logo.png",
+    logo: "https://toretto.biz.id/logo.webp",
+    image: "https://toretto.biz.id/logo.webp",
     description:
       "Layanan sewa bus pariwisata dan mobil harian di Surabaya. Tour & Travel terpercaya.",
     telephone: "+6285103632966",
