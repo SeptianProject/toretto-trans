@@ -1,11 +1,16 @@
-import { MetadataRoute } from "next";
+import type { MetadataRoute } from "next";
 import { mockTours, mockVehicles } from "@/data/mock";
+import {
+  SITE_URL,
+  getVehicleBasePath,
+  getVehicleSlug,
+  isBusVehicle,
+  isCarVehicle,
+} from "@/lib/seo-utils";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://toretto.biz.id";
   const now = new Date();
 
-  // Static Routes
   const staticRoutes: MetadataRoute.Sitemap = [
     "",
     "/tour",
@@ -14,27 +19,27 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/sewa-bus",
     "/tentang",
   ].map((route) => ({
-    url: `${baseUrl}${route}`,
+    url: `${SITE_URL}${route}`,
     lastModified: now,
-    changeFrequency: "weekly",
+    changeFrequency: route === "" ? "weekly" : "monthly",
     priority: route === "" ? 1.0 : 0.8,
   }));
 
-  // Dynamic Tour Routes
-  const tourRoutes: MetadataRoute.Sitemap = mockTours.map((t) => ({
-    url: `${baseUrl}/tour/${t.slug}`,
+  const tourRoutes: MetadataRoute.Sitemap = mockTours.map((tour) => ({
+    url: `${SITE_URL}/tour/${tour.slug}`,
     lastModified: now,
     changeFrequency: "weekly",
     priority: 0.7,
   }));
 
-  // Dynamic Vehicle Routes
-  const vehicleRoutes: MetadataRoute.Sitemap = mockVehicles.map((v) => ({
-    url: `${baseUrl}/${v.type === "mobil" ? "sewa-mobil" : "sewa-bus"}/${v.id}`,
-    lastModified: now,
-    changeFrequency: "weekly",
-    priority: 0.7,
-  }));
+  const vehicleRoutes: MetadataRoute.Sitemap = mockVehicles
+    .filter((vehicle) => isCarVehicle(vehicle) || isBusVehicle(vehicle))
+    .map((vehicle) => ({
+      url: `${SITE_URL}${getVehicleBasePath(vehicle)}/${getVehicleSlug(vehicle)}`,
+      lastModified: now,
+      changeFrequency: "weekly",
+      priority: 0.7,
+    }));
 
   return [...staticRoutes, ...tourRoutes, ...vehicleRoutes];
 }
